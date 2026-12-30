@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rollcall · Campus</title><link rel="stylesheet" href="style.css"><style>:root{--accent:#1754a3}</style></head>
+<body data-app="class">
+<header><b>◈ &nbsp; Rollcall</b><div class="row"><button class="ghost" id="reload">Refresh</button><button id="account">Workspace</button></div></header>
+<main>
+<details id="manage" hidden><summary>Private workspace</summary>
+<article><h2>Use another device</h2><p>This browser remembers your workspace. Copy the private key to restore it on another device. Anyone with the key can manage your records. Never share it as an invitation.</p>
+<button id="copyKey">Copy private key</button>
+<form id="restore"><label>Restore with a private key<input type="password" autocomplete="off" required pattern="[a-f0-9]{64}" name="key"></label><button>Restore workspace</button> <button type="button" class="ghost" id="newAccount">Switch to a fresh workspace</button></form></article></details>
+<section class="row hero"><div><small>Rollcall / WORKSPACE</small><h1>Class register</h1><p>Start a session or join using the code from your teacher.</p></div><button class="ghost" id="add">+ Session</button></section>
+<p id="notice" role="status" hidden class="note"></p>
+<div id="tools" class="row"></div>
+<article hidden id="editor"></article>
+<div id="content"><p>Loading your workspace…</p></div>
+<footer>Rollcall · Public demo. Use test names and sample data only. <a href="https://github.com/Div68143/sb1-zmtvvk">Source code</a></footer>
+</main>
+<script src="qrcode.js"></script><script src="app.js"></script></body></html>

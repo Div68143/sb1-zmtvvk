@@ -1,5 +1,17 @@
 # Rollcall · QR attendance
 
+**[Open the live app](https://div68143.github.io/sb1-zmtvvk/)**
+
+## Public edition
+
+The live version uses [web](web/) on GitHub Pages and a [shared data service](service/) with persistent storage. It opens a new workspace automatically. Use **Workspace** to copy the private key for use on another device. Keep it confidential. Use test data only.
+
+Create an item and share its invitation link with another browser or device. Each organizer controls their own records. Use a private window to try the guest flow.
+
+## Local Python edition
+
+The original Python application below runs independently with local accounts and its own database. Local and online data are separate.
+
 Start a class, show a rotating QR code, confirm check-ins and export the class register.
 
 1. Register the first account locally as the teacher. Start a session. The page refreshes every 20 seconds unless you are typing a new class name.
