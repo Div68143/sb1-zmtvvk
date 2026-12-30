@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+    {% macro csrf() %}
+        <input type="hidden" name="csrf" value="{{ g.token }}">
+    {% endmacro %}
+    <header><a href="/">◈ &nbsp; {{ title }}</a>{% if g.user %}<form method="post" action="/logout">{{ csrf() }}{{ g.user.name }} &nbsp; <button class="ghost">Sign out</button></form>{% endif %}</header>
+    <main>{% for message in get_flashed_messages() %}<p role="status" class="note">{{ message }}</p>{% endfor %}{% block content %}{% endblock %}</main></html>

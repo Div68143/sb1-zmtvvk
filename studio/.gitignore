@@ -1,0 +1,4 @@
+local.sqlite3*
+.session-key
+__pycache__/
+.venv/
